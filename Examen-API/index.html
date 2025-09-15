@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick y Morty</title>
+    <link rel="stylesheet" href="style.css">  
+    <!-- importacion bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" 
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" 
+    crossorigin="anonymous">
+    <!-- importacion jquery -->
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js" 
+    integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ=" 
+    crossorigin="anonymous"></script> 
+    <!-- importacion font-awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+</head>
+<body>
+    <div class="container my-5">
+    <h1>Rick y Morty</h1><br>
+        <button class="btn btn-primary" type="button" id="mostrar">Listar</button>
+
+        <table class="table-primary table table-striped mt-4 table-hover">
+            <thead>
+                <th>Id</th>
+                <th class="text-center">Nombre</th>
+                <th>Especie</th>
+                <th>Estado</th>
+                <th>Acciones</th>
+            </thead>
+            <tbody id="datos" class="table-light">
+                <tr>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Modal -->
+<div class="modal fade" id="modalpersonaje" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      
+      <div class="modal-header">
+        <h5 class="modal-title" id="modalLabel">Detalles del Personaje</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      
+      <div class="modal-body">
+        <div class="row">
+          <div class="col-md-4 text-center">
+            <img id="personajeImagen" src="" alt="Imagen del personaje" class="img-fluid rounded">
+          </div>
+          <div class="col-md-8">
+            <h3 id="personajeNombre"></h3>
+            <p><strong>Estado:</strong> <span id="personajeEstado"></span></p>
+            <p><strong>Especie:</strong> <span id="personajeEspecie"></span></p>
+            <p><strong>Género:</strong> <span id="personajeGenero"></span></p>
+            <p><strong>Origen:</strong> <span id="personajeOrigen"></span></p>
+            <p><strong>Ubicación:</strong> <span id="personajeUbicacion"></span></p>
+            <p><strong>Tipo:</strong> <span id="personajeTipo"></span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <script src="main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
